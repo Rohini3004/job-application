@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: "Times New Roman";
+      background: #f8f5ef;
+      margin: 0;
+      padding: 30px;
+    }
+
+    .a4 {
+      width: 210mm;
+      min-height: 297mm;
+    }
+
+    h1, h2 {
+      text-align: center;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    td, th {
+      border: 1px solid #b08c6a;
+      padding: 6px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="a4">
+  <h1>7S IQ PRIVATE LIMITED</h1>
+  <h2>Application Form</h2>
+
+  <table>
+    <tr>
+      <td>Full Name</td><td>{{fullName}}</td>
+      <td>Nationality</td><td>{{nationality}}</td>
+    </tr>
+    <tr>
+      <td>Phone</td><td>{{phone}}</td>
+      <td>Email</td><td>{{email}}</td>
+    </tr>
+  </table>
+
+  <h3>Education</h3>
+  <table>
+    <tr>
+      <th>Degree</th><th>Institute</th><th>Year</th><th>Grade</th><th>City</th>
+    </tr>
+    {{educationRows}}
+  </table>
+
+  <h3>Employment History</h3>
+  <table>
+    <tr>
+      <th>Company</th><th>Position</th><th>Year</th><th>Reason</th>
+    </tr>
+    {{employmentRows}}
+  </table>
+
+</div>
+
+</body>
+</html>
